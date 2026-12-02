@@ -1,5 +1,7 @@
 # figma-make-app
 
+> **Documento rector de SoftNanTec:** antes de cambiar textos comerciales o presentar funciones, leer `SOFTNANTEC_OBJETIVO_Y_POLITICA_COMERCIAL.md` (carpeta superior a este repositorio; documento interno, no copiarlo aquí). No mostrar como reales cobros, comprobantes o avisos simulados.
+
 React + Vite + Tailwind CSS project running inside Figma Make.
 
 ## Development Server
